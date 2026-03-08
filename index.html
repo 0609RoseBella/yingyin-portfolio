@@ -1,0 +1,549 @@
+{\rtf1\ansi\ansicpg936\cocoartf2868
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx566\tx1133\tx1700\tx2267\tx2834\tx3401\tx3968\tx4535\tx5102\tx5669\tx6236\tx6803\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 \
+html_content = '''<!DOCTYPE html>\
+<html lang="zh-CN">\
+<head>\
+    <meta charset="UTF-8">\
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\
+    <title>\uc0\u30000 \u38634 \u21331  | \u21697 \u29260 \u22686 \u38271 \u19987 \u23478  \'b7 \u26032 \u23186 \u20307 \u25112 \u30053 \u39038 \u38382 </title>\
+    <script src="https://cdn.tailwindcss.com"></script>\
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">\
+    <script src="https://unpkg.com/lucide@latest"></script>\
+    <style type="text/tailwindcss">\
+        @layer base \{\
+            :root \{\
+                --color-primary: #1a1a1a;\
+                --color-accent: #c9a962;\
+                --color-muted: #f5f5f0;\
+            \}\
+            body \{\
+                font-family: 'Inter', sans-serif;\
+                background-color: #fafaf9;\
+            \}\
+            h1, h2, h3 \{\
+                font-family: 'Noto Serif SC', serif;\
+            \}\
+        \}\
+        @layer components \{\
+            .text-gradient \{\
+                background: linear-gradient(135deg, #1a1a1a 0%, #4a4a4a 100%);\
+                -webkit-background-clip: text;\
+                -webkit-text-fill-color: transparent;\
+            \}\
+            .accent-line \{\
+                background: linear-gradient(90deg, #c9a962 0%, transparent 100%);\
+            \}\
+            .glass-card \{\
+                background: rgba(255, 255, 255, 0.7);\
+                backdrop-filter: blur(10px);\
+                border: 1px solid rgba(255, 255, 255, 0.3);\
+            \}\
+            .hover-lift \{\
+                transition: transform 0.3s ease, box-shadow 0.3s ease;\
+            \}\
+            .hover-lift:hover \{\
+                transform: translateY(-4px);\
+                box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.1);\
+            \}\
+            .stat-number \{\
+                font-variant-numeric: tabular-nums;\
+            \}\
+        \}\
+    </style>\
+</head>\
+<body class="text-gray-800 antialiased">\
+\
+    <!-- Navigation -->\
+    <nav class="fixed top-0 w-full bg-white/80 backdrop-blur-md z-50 border-b border-gray-100">\
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">\
+            <div class="text-xl font-bold tracking-tight" style="font-family: 'Noto Serif SC', serif;">\
+                \uc0\u30000 \u38634 \u21331 <span class="text-gray-400 text-sm ml-2 font-normal">Ying Yin</span>\
+            </div>\
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-gray-600">\
+                <a href="#about" class="hover:text-black transition-colors">\uc0\u20851 \u20110 </a>\
+                <a href="#achievements" class="hover:text-black transition-colors">\uc0\u25112 \u32489 </a>\
+                <a href="#experience" class="hover:text-black transition-colors">\uc0\u32463 \u21382 </a>\
+                <a href="#portfolio" class="hover:text-black transition-colors">\uc0\u20316 \u21697 </a>\
+                <a href="#contact" class="hover:text-black transition-colors">\uc0\u32852 \u31995 </a>\
+            </div>\
+            <a href="#contact" class="bg-black text-white px-5 py-2 rounded-full text-sm font-medium hover:bg-gray-800 transition-colors">\
+                \uc0\u32852 \u31995 \u25105 \
+            </a>\
+        </div>\
+    </nav>\
+\
+    <!-- Hero Section -->\
+    <section class="pt-32 pb-20 px-6">\
+        <div class="max-w-6xl mx-auto">\
+            <div class="grid md:grid-cols-2 gap-12 items-center">\
+                <div class="space-y-8">\
+                    <div class="space-y-4">\
+                        <div class="inline-flex items-center space-x-2 text-sm text-gray-500">\
+                            <span class="w-8 h-[1px] bg-gray-300"></span>\
+                            <span>Brand Growth Strategist</span>\
+                        </div>\
+                        <h1 class="text-5xl md:text-6xl font-bold leading-tight text-gradient">\
+                            \uc0\u20174 0\u21040 1<br/>\u21697 \u29260 \u25805 \u30424 \u25163 \
+                        </h1>\
+                        <p class="text-xl text-gray-600 leading-relaxed max-w-lg">\
+                            3\uc0\u24180 \u28145 \u32789 \u26032 \u23186 \u20307 \u36816 \u33829 \u19982 \u21697 \u29260 \u22686 \u38271 \u65292 \u25797 \u38271 <strong class="text-black">AI+\u20869 \u23481 \u25112 \u30053 </strong>\u65292 \
+                            \uc0\u26366 \u20027 \u23548 \u25252 \u32932 \u21697 \u29260 \u20174 0\u21040 \u21306 \u22495 TOP1\u65288 \u24066 \u22330 \u20221 \u39069 50%\u65289 \u65292 ROI\u25552 \u21319 2.78\u20493 \u12290 \
+                        </p>\
+                    </div>\
+                    \
+                    <div class="flex flex-wrap gap-3">\
+                        <span class="px-4 py-2 bg-black text-white rounded-full text-sm">\uc0\u21697 \u29260 \u20840 \u26696 \u31574 \u21010 </span>\
+                        <span class="px-4 py-2 bg-gray-200 text-gray-800 rounded-full text-sm">\uc0\u23567 \u32418 \u20070 /\u25238 \u38899 \u36816 \u33829 </span>\
+                        <span class="px-4 py-2 bg-gray-200 text-gray-800 rounded-full text-sm">AI\uc0\u20869 \u23481 \u29983 \u20135 </span>\
+                        <span class="px-4 py-2 bg-gray-200 text-gray-800 rounded-full text-sm">\uc0\u30452 \u25773 \u30005 \u21830 </span>\
+                    </div>\
+\
+                    <div class="flex space-x-4 pt-4">\
+                        <a href="#contact" class="bg-black text-white px-8 py-3 rounded-full font-medium hover:bg-gray-800 transition-all hover:scale-105">\
+                            \uc0\u23547 \u27714 \u20840 \u32844 \u26426 \u20250 \
+                        </a>\
+                        <a href="#portfolio" class="border border-gray-300 text-gray-800 px-8 py-3 rounded-full font-medium hover:border-black transition-colors">\
+                            \uc0\u26597 \u30475 \u26696 \u20363 \
+                        </a>\
+                    </div>\
+                </div>\
+                \
+                <div class="relative">\
+                    <div class="absolute inset-0 bg-gradient-to-br from-gray-200 to-gray-100 rounded-3xl transform rotate-3"></div>\
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=800&fit=crop" \
+                         alt="\uc0\u30000 \u38634 \u21331 " \
+                         class="relative rounded-3xl shadow-2xl w-full object-cover h-[600px] grayscale hover:grayscale-0 transition-all duration-700">\
+                    <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl max-w-xs">\
+                        <div class="flex items-center space-x-3 mb-2">\
+                            <div class="w-10 h-10 bg-black rounded-full flex items-center justify-center">\
+                                <i data-lucide="trending-up" class="w-5 h-5 text-white"></i>\
+                            </div>\
+                            <div>\
+                                <div class="text-2xl font-bold stat-number">1500w+</div>\
+                                <div class="text-xs text-gray-500">\uc0\u24180 GMV</div>\
+                            </div>\
+                        </div>\
+                    </div>\
+                </div>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- Stats Bar -->\
+    <section id="achievements" class="py-16 bg-black text-white">\
+        <div class="max-w-6xl mx-auto px-6">\
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">\
+                <div class="space-y-2">\
+                    <div class="text-4xl font-bold text-[#c9a962] stat-number">50%</div>\
+                    <div class="text-sm text-gray-400">\uc0\u21306 \u22495 \u24066 \u22330 \u20221 \u39069 </div>\
+                </div>\
+                <div class="space-y-2">\
+                    <div class="text-4xl font-bold text-[#c9a962] stat-number">2.78x</div>\
+                    <div class="text-sm text-gray-400">ROI\uc0\u25552 \u21319 </div>\
+                </div>\
+                <div class="space-y-2">\
+                    <div class="text-4xl font-bold text-[#c9a962] stat-number">1/2</div>\
+                    <div class="text-sm text-gray-400">\uc0\u34892 \u19994 \u33719 \u23458 \u25104 \u26412 </div>\
+                </div>\
+                <div class="space-y-2">\
+                    <div class="text-4xl font-bold text-[#c9a962] stat-number">900+</div>\
+                    <div class="text-sm text-gray-400">\uc0\u23567 \u32418 \u20070 \u21407 \u21019 \u20869 \u23481 </div>\
+                </div>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- About Section -->\
+    <section id="about" class="py-24 px-6">\
+        <div class="max-w-6xl mx-auto">\
+            <div class="grid md:grid-cols-3 gap-12">\
+                <div class="md:col-span-1">\
+                    <div class="sticky top-32">\
+                        <h2 class="text-3xl font-bold mb-4">\uc0\u20851 \u20110 \u25105 </h2>\
+                        <div class="w-16 h-1 bg-[#c9a962] mb-6"></div>\
+                        <p class="text-gray-600 leading-relaxed">\
+                            \uc0\u25317 \u26377 \u21019 \u19994 \u32773 \u24515 \u24577 \u65288 Owner\u65289 \u30340 \u21697 \u29260 \u22686 \u38271 \u19987 \u23478 \u65292 \
+                            \uc0\u20855 \u22791 \u20174 0\u21040 1\u23454 \u25112 \u32463 \u39564 \u30340 \u22686 \u38271 \u36127 \u36131 \u20154 \u12290 \
+                        </p>\
+                    </div>\
+                </div>\
+                <div class="md:col-span-2 space-y-8">\
+                    <div class="glass-card p-8 rounded-2xl hover-lift">\
+                        <h3 class="text-xl font-bold mb-4 flex items-center">\
+                            <i data-lucide="target" class="w-5 h-5 mr-2 text-[#c9a962]"></i>\
+                            \uc0\u26680 \u24515 \u20248 \u21183 \
+                        </h3>\
+                        <ul class="space-y-3 text-gray-700">\
+                            <li class="flex items-start">\
+                                <span class="w-2 h-2 bg-[#c9a962] rounded-full mt-2 mr-3 flex-shrink-0"></span>\
+                                <span><strong>\uc0\u29992 \u25143 \u22686 \u38271 \u19987 \u23478 \u65306 </strong>3\u24180 \u20174 \u19994 \u32463 \u39564 \u65292 \u28145 \u32789 \u20869 \u23481 \u36816 \u33829 \u19982 \u21697 \u29260 \u22686 \u38271 \u65292 \u29420 \u31435 \u25805 \u30424 \u20869 \u23481 \u19982 \u22686 \u38271 \u20840 \u38142 \u36335 </span>\
+                            </li>\
+                            <li class="flex items-start">\
+                                <span class="w-2 h-2 bg-[#c9a962] rounded-full mt-2 mr-3 flex-shrink-0"></span>\
+                                <span><strong>\uc0\u33829 \u38144 \u25112 \u32489 \u21331 \u36234 \u65306 </strong>3\u24180 \u20869 \u23558 \u21697 \u29260 \u25171 \u36896 \u20026 \u21306 \u22495 \u24066 \u22330 TOP1\u65292 \u39318 \u21333 \u20215 \u20540 \u25552 \u21319 \u33267 \u34892 \u19994 \u22343 \u20540 3\u20493 </span>\
+                            </li>\
+                            <li class="flex items-start">\
+                                <span class="w-2 h-2 bg-[#c9a962] rounded-full mt-2 mr-3 flex-shrink-0"></span>\
+                                <span><strong>\uc0\u26032 \u23186 \u20307 \u20840 \u33021 \u36873 \u25163 \u65306 </strong>\u31934 \u36890 \u20869 \u23481 \u31574 \u30053 \u12289 \u23567 \u32418 \u20070 \u31181 \u33609 \u12289 \u30701 \u35270 \u39057 \u21019 \u26032 \u12289 \u30452 \u25773 \u36816 \u33829 \u19982 \u25968 \u25454 \u39537 \u21160 \u22686 \u38271 </span>\
+                            </li>\
+                        </ul>\
+                    </div>\
+\
+                    <div class="glass-card p-8 rounded-2xl hover-lift">\
+                        <h3 class="text-xl font-bold mb-4 flex items-center">\
+                            <i data-lucide="sparkles" class="w-5 h-5 mr-2 text-[#c9a962]"></i>\
+                            AI+\uc0\u20869 \u23481 \u36816 \u33829 \u33021 \u21147 \
+                        </h3>\
+                        <div class="grid md:grid-cols-2 gap-4">\
+                            <div class="p-4 bg-gray-50 rounded-xl">\
+                                <div class="font-semibold mb-2">AI\uc0\u20869 \u23481 \u29983 \u20135 </div>\
+                                <div class="text-sm text-gray-600">\uc0\u29087 \u32451 \u36816 \u29992 AI\u24037 \u20855 \u36827 \u34892 \u25991 \u26696 \u29983 \u25104 \u12289 \u35270 \u39057 \u33050 \u26412 \u21019 \u20316 \u12289 \u25968 \u25454 \u20998 \u26512 </div>\
+                            </div>\
+                            <div class="p-4 bg-gray-50 rounded-xl">\
+                                <div class="font-semibold mb-2">\uc0\u26234 \u33021 \u25237 \u25918 \u20248 \u21270 </div>\
+                                <div class="text-sm text-gray-600">\uc0\u22522 \u20110 \u25968 \u25454 \u21453 \u39304 \u26426 \u21046 \u65292 \u23454 \u29616 \u20869 \u23481 \u31934 \u20934 \u35302 \u36798 \u19982 \u39640 \u25928 \u36716 \u21270 </div>\
+                            </div>\
+                            <div class="p-4 bg-gray-50 rounded-xl">\
+                                <div class="font-semibold mb-2">\uc0\u30697 \u38453 \u36134 \u21495 \u36816 \u33829 </div>\
+                                <div class="text-sm text-gray-600">\uc0\u31995 \u32479 \u36816 \u33829 4\u20010 \u25238 \u38899 \u34013 V\u12289 1\u20010 \u23567 \u32418 \u20070 \u34013 V\u21450 4\u20010 \u20010 \u20154 IP\u36134 \u21495 </div>\
+                            </div>\
+                            <div class="p-4 bg-gray-50 rounded-xl">\
+                                <div class="font-semibold mb-2">\uc0\u29190 \u27454 \u20869 \u23481 \u22797 \u21046 </div>\
+                                <div class="text-sm text-gray-600">\uc0\u26366 \u38646 \u25104 \u26412 \u25171 \u36896 \u22810 \u31687 \u38405 \u35835 \u37327 10w+\u23567 \u32418 \u20070 \u31508 \u35760 </div>\
+                            </div>\
+                        </div>\
+                    </div>\
+                </div>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- Experience Timeline -->\
+    <section id="experience" class="py-24 px-6 bg-white">\
+        <div class="max-w-6xl mx-auto">\
+            <div class="text-center mb-16">\
+                <h2 class="text-3xl font-bold mb-4">\uc0\u24037 \u20316 \u32463 \u21382 </h2>\
+                <p class="text-gray-600">\uc0\u20174 \u21697 \u29260 \u25805 \u30424 \u25163 \u21040 \u29420 \u31435 \u21019 \u19994 \u32773 \u30340 \u25104 \u38271 \u36335 \u24452 </p>\
+            </div>\
+\
+            <div class="relative">\
+                <div class="absolute left-4 md:left-1/2 transform md:-translate-x-1/2 h-full w-0.5 bg-gray-200"></div>\
+                \
+                <!-- Job 1 -->\
+                <div class="relative mb-12 md:mb-0">\
+                    <div class="md:flex items-center justify-between">\
+                        <div class="md:w-5/12 md:text-right md:pr-8 mb-4 md:mb-0">\
+                            <div class="glass-card p-6 rounded-2xl hover-lift inline-block text-left md:text-right">\
+                                <div class="text-sm text-[#c9a962] font-semibold mb-1">2022.12 - \uc0\u33267 \u20170 </div>\
+                                <h3 class="text-lg font-bold mb-2">\uc0\u26032 \u23186 \u20307 \u21697 \u29260 \u25512 \u24191 \u36127 \u36131 \u20154 </h3>\
+                                <div class="text-gray-600 text-sm mb-3">\uc0\u40657 \u40857 \u27743 \u30465 \u28165 \u28548 \u26377 \u38480 \u36131 \u20219 \u20844 \u21496 </div>\
+                                <ul class="text-sm text-gray-600 space-y-1">\
+                                    <li>\'95 \uc0\u20027 \u23548 \u21697 \u29260 \u20174 0\u21040 1\u25645 \u24314 \u65292 3\u24180 \u20570 \u21040 \u21306 \u22495 TOP1</li>\
+                                    <li>\'95 \uc0\u24180 GMV 1500w+\u65292 ROI\u25552 \u21319 2.78\u20493 </li>\
+                                    <li>\'95 \uc0\u33719 \u23458 \u25104 \u26412 \u38477 \u33267 \u34892 \u19994 1/2</li>\
+                                </ul>\
+                            </div>\
+                        </div>\
+                        <div class="absolute left-4 md:left-1/2 transform -translate-x-1/2 w-4 h-4 bg-[#c9a962] rounded-full border-4 border-white shadow"></div>\
+                        <div class="md:w-5/12 md:pl-8"></div>\
+                    </div>\
+                </div>\
+\
+                <!-- Job 2 -->\
+                <div class="relative mb-12 md:mb-0 md:mt-12">\
+                    <div class="md:flex items-center justify-between">\
+                        <div class="md:w-5/12 md:pr-8"></div>\
+                        <div class="absolute left-4 md:left-1/2 transform -translate-x-1/2 w-4 h-4 bg-gray-400 rounded-full border-4 border-white shadow"></div>\
+                        <div class="md:w-5/12 md:pl-8 mb-4 md:mb-0">\
+                            <div class="glass-card p-6 rounded-2xl hover-lift">\
+                                <div class="text-sm text-gray-500 font-semibold mb-1">\uc0\u24403 \u21069 </div>\
+                                <h3 class="text-lg font-bold mb-2">\uc0\u19996 \u39118 \u27773 \u36710  \'b7 \u26032 \u23186 \u20307 \u36816 \u33829 </h3>\
+                                <div class="text-gray-600 text-sm">\uc0\u23547 \u27714 \u26356 \u20855 \u25361 \u25112 \u24615 \u30340 \u21697 \u29260 \u22686 \u38271 \u26426 \u20250 </div>\
+                            </div>\
+                        </div>\
+                    </div>\
+                </div>\
+\
+                <!-- Side Projects -->\
+                <div class="relative md:mt-12">\
+                    <div class="md:flex items-center justify-between">\
+                        <div class="md:w-5/12 md:text-right md:pr-8 mb-4 md:mb-0">\
+                            <div class="glass-card p-6 rounded-2xl hover-lift inline-block text-left md:text-right border-2 border-dashed border-gray-300">\
+                                <div class="text-sm text-gray-500 font-semibold mb-1">\uc0\u21103 \u19994 \u25506 \u32034 \u20013 </div>\
+                                <h3 class="text-lg font-bold mb-2">\uc0\u36328 \u22659 \u30005 \u21830  & \u23567 \u32418 \u20070 \u30005 \u21830 </h3>\
+                                <ul class="text-sm text-gray-600 space-y-1">\
+                                    <li>\'95 \uc0\u19996 \u21335 \u20122 \u24066 \u22330 \u38138 \u21697 \u38454 \u27573 </li>\
+                                    <li>\'95 \uc0\u33738 \u20048 \u37240 \u22902 \u23567 \u32418 \u20070 \u24215 \u38138 \u36816 \u33829 </li>\
+                                    <li>\'95 \uc0\u25345 \u32493 \u25506 \u32034 \u21830 \u19994 \u26426 \u20250 </li>\
+                                </ul>\
+                            </div>\
+                        </div>\
+                        <div class="absolute left-4 md:left-1/2 transform -translate-x-1/2 w-4 h-4 bg-gray-300 rounded-full border-4 border-white shadow"></div>\
+                        <div class="md:w-5/12 md:pl-8"></div>\
+                    </div>\
+                </div>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- Portfolio Section -->\
+    <section id="portfolio" class="py-24 px-6">\
+        <div class="max-w-6xl mx-auto">\
+            <div class="flex justify-between items-end mb-12">\
+                <div>\
+                    <h2 class="text-3xl font-bold mb-2">\uc0\u23454 \u25112 \u26696 \u20363 </h2>\
+                    <p class="text-gray-600">\uc0\u21487 \u37327 \u21270 \u30340 \u22686 \u38271 \u25104 \u26524 \u19982 \u20869 \u23481 \u21019 \u20316 </p>\
+                </div>\
+                <a href="#" class="text-sm font-medium text-gray-600 hover:text-black flex items-center">\
+                    \uc0\u26597 \u30475 \u26356 \u22810  <i data-lucide="arrow-right" class="w-4 h-4 ml-1"></i>\
+                </a>\
+            </div>\
+\
+            <div class="grid md:grid-cols-3 gap-6">\
+                <!-- Case 1 -->\
+                <div class="group cursor-pointer">\
+                    <div class="relative overflow-hidden rounded-2xl mb-4">\
+                        <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=600&h=400&fit=crop" \
+                             alt="\uc0\u23567 \u32418 \u20070 \u36816 \u33829 " \
+                             class="w-full h-64 object-cover transform group-hover:scale-105 transition-transform duration-500">\
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>\
+                        <div class="absolute bottom-4 left-4 text-white opacity-0 group-hover:opacity-100 transition-opacity">\
+                            <div class="text-sm font-medium">\uc0\u23567 \u32418 \u20070 \u30697 \u38453 \u36816 \u33829 </div>\
+                        </div>\
+                    </div>\
+                    <h3 class="font-bold text-lg mb-2">\uc0\u25252 \u32932 \u21697 \u29260 \u23567 \u32418 \u20070 \u20174 0\u21040 1</h3>\
+                    <p class="text-gray-600 text-sm mb-3">\uc0\u32047 \u35745 \u21019 \u20316 900+\u31687 \u21407 \u21019 \u20869 \u23481 \u65292 \u24179 \u22343 \u26333 \u20809 \u37327 2000+\u65292 \u25171 \u36896 20+\u31687 \u29190 \u27454 \u31508 \u35760 </p>\
+                    <div class="flex gap-2">\
+                        <span class="text-xs px-3 py-1 bg-gray-100 rounded-full">\uc0\u23567 \u32418 \u20070 </span>\
+                        <span class="text-xs px-3 py-1 bg-gray-100 rounded-full">\uc0\u20869 \u23481 \u31574 \u30053 </span>\
+                    </div>\
+                </div>\
+\
+                <!-- Case 2 -->\
+                <div class="group cursor-pointer">\
+                    <div class="relative overflow-hidden rounded-2xl mb-4">\
+                        <img src="https://images.unsplash.com/photo-1593642632823-8f78536788c6?w=600&h=400&fit=crop" \
+                             alt="\uc0\u25238 \u38899 \u30452 \u25773 " \
+                             class="w-full h-64 object-cover transform group-hover:scale-105 transition-transform duration-500">\
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>\
+                        <div class="absolute bottom-4 left-4 text-white opacity-0 group-hover:opacity-100 transition-opacity">\
+                            <div class="text-sm font-medium">\uc0\u30452 \u25773 \u30005 \u21830 </div>\
+                        </div>\
+                    </div>\
+                    <h3 class="font-bold text-lg mb-2">\uc0\u25238 \u38899 \u30452 \u25773 GMV\u22686 \u38271 </h3>\
+                    <p class="text-gray-600 text-sm mb-3">\uc0\u36830 \u32493 \u23454 \u29616 \u26376 \u24230 GMV 6w+\u65292 ROI 13\u20493 \u65292 \u31283 \u23621 \u21704 \u23572 \u28392 \u22320 \u21306 \u30452 \u25773 \u27036 \u21333 \u39318 \u20301 </p>\
+                    <div class="flex gap-2">\
+                        <span class="text-xs px-3 py-1 bg-gray-100 rounded-full">\uc0\u25238 \u38899 </span>\
+                        <span class="text-xs px-3 py-1 bg-gray-100 rounded-full">\uc0\u30452 \u25773 \u36816 \u33829 </span>\
+                    </div>\
+                </div>\
+\
+                <!-- Case 3 -->\
+                <div class="group cursor-pointer">\
+                    <div class="relative overflow-hidden rounded-2xl mb-4">\
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=400&fit=crop" \
+                             alt="\uc0\u21697 \u29260 \u31574 \u21010 " \
+                             class="w-full h-64 object-cover transform group-hover:scale-105 transition-transform duration-500">\
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>\
+                        <div class="absolute bottom-4 left-4 text-white opacity-0 group-hover:opacity-100 transition-opacity">\
+                            <div class="text-sm font-medium">\uc0\u21697 \u29260 \u20840 \u26696 </div>\
+                        </div>\
+                    </div>\
+                    <h3 class="font-bold text-lg mb-2">\uc0\u21697 \u29260 \u20307 \u31995 \u20174 0\u25645 \u24314 </h3>\
+                    <p class="text-gray-600 text-sm mb-3">\uc0\u20027 \u23548 \u21697 \u29260 \u25163 \u20876 \u20840 \u27969 \u31243 \u21046 \u20316 \u65292 \u32447 \u19978 \u32447 \u19979 \u19968 \u20307 \u21270 VI\u35774 \u35745 \u65292 \u24314 \u31435 \u21697 \u29260 \u35748 \u30693 \u24230 </p>\
+                    <div class="flex gap-2">\
+                        <span class="text-xs px-3 py-1 bg-gray-100 rounded-full">\uc0\u21697 \u29260 \u31574 \u21010 </span>\
+                        <span class="text-xs px-3 py-1 bg-gray-100 rounded-full">VI\uc0\u35774 \u35745 </span>\
+                    </div>\
+                </div>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- Skills Matrix -->\
+    <section class="py-24 px-6 bg-white">\
+        <div class="max-w-6xl mx-auto">\
+            <h2 class="text-3xl font-bold mb-12 text-center">\uc0\u33021 \u21147 \u30697 \u38453 </h2>\
+            <div class="grid md:grid-cols-3 gap-8">\
+                <div class="text-center p-8 rounded-2xl bg-gray-50 hover:bg-gray-100 transition-colors">\
+                    <div class="w-16 h-16 bg-black text-white rounded-full flex items-center justify-center mx-auto mb-4">\
+                        <i data-lucide="pen-tool" class="w-8 h-8"></i>\
+                    </div>\
+                    <h3 class="font-bold text-lg mb-3">\uc0\u20869 \u23481 \u21019 \u20316 </h3>\
+                    <ul class="text-sm text-gray-600 space-y-2">\
+                        <li>\uc0\u25991 \u26696 \u31574 \u21010 \u19982 \u25776 \u20889 </li>\
+                        <li>\uc0\u30701 \u35270 \u39057 \u33050 \u26412 \u21019 \u20316 </li>\
+                        <li>AI\uc0\u36741 \u21161 \u20869 \u23481 \u29983 \u20135 </li>\
+                        <li>\uc0\u35270 \u35273 \u23457 \u32654 \u25226 \u25511 </li>\
+                    </ul>\
+                </div>\
+                <div class="text-center p-8 rounded-2xl bg-gray-50 hover:bg-gray-100 transition-colors">\
+                    <div class="w-16 h-16 bg-black text-white rounded-full flex items-center justify-center mx-auto mb-4">\
+                        <i data-lucide="bar-chart-2" class="w-8 h-8"></i>\
+                    </div>\
+                    <h3 class="font-bold text-lg mb-3">\uc0\u25968 \u25454 \u20998 \u26512 </h3>\
+                    <ul class="text-sm text-gray-600 space-y-2">\
+                        <li>\uc0\u29992 \u25143 \u20915 \u31574 \u36335 \u24452 \u20998 \u26512 </li>\
+                        <li>ROI\uc0\u25928 \u26524 \u36861 \u36394 </li>\
+                        <li>\uc0\u24179 \u21488 \u27969 \u37327 \u36923 \u36753 </li>\
+                        <li>\uc0\u25968 \u25454 \u39537 \u21160 \u20915 \u31574 </li>\
+                    </ul>\
+                </div>\
+                <div class="text-center p-8 rounded-2xl bg-gray-50 hover:bg-gray-100 transition-colors">\
+                    <div class="w-16 h-16 bg-black text-white rounded-full flex items-center justify-center mx-auto mb-4">\
+                        <i data-lucide="users" class="w-8 h-8"></i>\
+                    </div>\
+                    <h3 class="font-bold text-lg mb-3">\uc0\u22242 \u38431 \u31649 \u29702 </h3>\
+                    <ul class="text-sm text-gray-600 space-y-2">\
+                        <li>\uc0\u20869 \u23481 \u22242 \u38431 \u22521 \u35757 </li>\
+                        <li>\uc0\u36328 \u37096 \u38376 \u21327 \u20316 </li>\
+                        <li>\uc0\u39033 \u30446 \u31649 \u29702 </li>\
+                        <li>\uc0\u26631 \u20934 \u21270 SOP\u24314 \u31435 </li>\
+                    </ul>\
+                </div>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- Education & Certs -->\
+    <section class="py-24 px-6">\
+        <div class="max-w-6xl mx-auto">\
+            <div class="grid md:grid-cols-2 gap-12">\
+                <div>\
+                    <h3 class="text-2xl font-bold mb-6">\uc0\u25945 \u32946 \u32972 \u26223 </h3>\
+                    <div class="space-y-6">\
+                        <div class="border-l-2 border-[#c9a962] pl-6">\
+                            <div class="text-sm text-gray-500">2021.09 - 2022.06</div>\
+                            <div class="font-bold">\uc0\u26032 \u21335 \u23041 \u23572 \u22763 \u22823 \u23398 \u65288 QS44\u65289 </div>\
+                            <div class="text-gray-600">\uc0\u21830 \u23398 \u30805 \u22763  - \u37329 \u34701 \u19987 \u19994 \u26041 \u21521 </div>\
+                        </div>\
+                        <div class="border-l-2 border-gray-300 pl-6">\
+                            <div class="text-sm text-gray-500">2019.08 - 2021.06</div>\
+                            <div class="font-bold">\uc0\u26118 \u22763 \u20848 \u22823 \u23398 \u65288 QS46\u65289 </div>\
+                            <div class="text-gray-600">\uc0\u22269 \u38469 \u32463 \u27982 \u19982 \u37329 \u34701 \u30805 \u22763 </div>\
+                        </div>\
+                        <div class="border-l-2 border-gray-300 pl-6">\
+                            <div class="text-sm text-gray-500">2015.09 - 2019.07</div>\
+                            <div class="font-bold">\uc0\u21704 \u23572 \u28392 \u24072 \u33539 \u22823 \u23398 </div>\
+                            <div class="text-gray-600">\uc0\u31649 \u29702 \u23398 \u23398 \u22763  - \u36130 \u21153 \u20250 \u35745 \u26041 \u21521 </div>\
+                        </div>\
+                    </div>\
+                </div>\
+                <div>\
+                    <h3 class="text-2xl font-bold mb-6">\uc0\u35821 \u35328 \u19982 \u25216 \u33021 </h3>\
+                    <div class="space-y-4">\
+                        <div class="flex justify-between items-center p-4 bg-gray-50 rounded-xl">\
+                            <span class="font-medium">\uc0\u33521 \u35821 </span>\
+                            <span class="text-gray-600">CET-6 / \uc0\u38597 \u24605 7.5</span>\
+                        </div>\
+                        <div class="flex justify-between items-center p-4 bg-gray-50 rounded-xl">\
+                            <span class="font-medium">\uc0\u25968 \u25454 \u20998 \u26512 </span>\
+                            <span class="text-gray-600">Excel / STATA / C++\uc0\u22522 \u30784 </span>\
+                        </div>\
+                        <div class="flex justify-between items-center p-4 bg-gray-50 rounded-xl">\
+                            <span class="font-medium">\uc0\u19987 \u19994 \u35777 \u20070 </span>\
+                            <span class="text-gray-600">\uc0\u35777 \u21048 \u20174 \u19994 \u36164 \u26684  / CFA\u22791 \u32771 \u20013 </span>\
+                        </div>\
+                    </div>\
+                </div>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- Contact Section -->\
+    <section id="contact" class="py-24 px-6 bg-black text-white">\
+        <div class="max-w-4xl mx-auto text-center">\
+            <h2 class="text-4xl font-bold mb-6">\uc0\u24320 \u21551 \u21512 \u20316 </h2>\
+            <p class="text-gray-400 text-lg mb-12 max-w-2xl mx-auto">\
+                \uc0\u27491 \u22312 \u23547 \u25214 \u24180 \u34218 \u21512 \u29702 \u12289 \u20855 \u22791 \u39640 \u25104 \u38271 \u24615 \u30340 \u20840 \u32844 \u26426 \u20250 \u65292 \u21516 \u26102 \u24320 \u25918 \u21697 \u29260 \u21672 \u35810 \u19982 \u20869 \u23481 \u36816 \u33829 \u39038 \u38382 \u21512 \u20316 \u12290 \
+            </p>\
+            \
+            <div class="grid md:grid-cols-3 gap-8 mb-12">\
+                <div class="p-6 rounded-2xl bg-white/5 backdrop-blur">\
+                    <i data-lucide="phone" class="w-8 h-8 mx-auto mb-4 text-[#c9a962]"></i>\
+                    <div class="text-sm text-gray-400 mb-1">\uc0\u30005 \u35805 </div>\
+                    <div class="font-mono">18846165837</div>\
+                </div>\
+                <div class="p-6 rounded-2xl bg-white/5 backdrop-blur">\
+                    <i data-lucide="mail" class="w-8 h-8 mx-auto mb-4 text-[#c9a962]"></i>\
+                    <div class="text-sm text-gray-400 mb-1">\uc0\u37038 \u31665 </div>\
+                    <div class="font-mono text-sm">Lynn_0609@163.com</div>\
+                </div>\
+                <div class="p-6 rounded-2xl bg-white/5 backdrop-blur">\
+                    <i data-lucide="map-pin" class="w-8 h-8 mx-auto mb-4 text-[#c9a962]"></i>\
+                    <div class="text-sm text-gray-400 mb-1">\uc0\u25152 \u22312 \u22320 </div>\
+                    <div>\uc0\u21704 \u23572 \u28392 \u24066 \u22825 \u40517 \u28286 </div>\
+                </div>\
+            </div>\
+\
+            <div class="flex justify-center space-x-4">\
+                <a href="tel:18846165837" class="bg-white text-black px-8 py-3 rounded-full font-medium hover:bg-gray-200 transition-colors">\
+                    \uc0\u30452 \u25509 \u33268 \u30005 \
+                </a>\
+                <a href="mailto:Lynn_0609@163.com" class="border border-white/30 text-white px-8 py-3 rounded-full font-medium hover:bg-white/10 transition-colors">\
+                    \uc0\u21457 \u36865 \u37038 \u20214 \
+                </a>\
+            </div>\
+        </div>\
+    </section>\
+\
+    <!-- Footer -->\
+    <footer class="bg-black text-white/40 py-8 px-6 border-t border-white/10">\
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center text-sm">\
+            <div>\'a9 2025 \uc0\u30000 \u38634 \u21331 . All rights reserved.</div>\
+            <div class="mt-4 md:mt-0">Brand Growth Strategist & Content Operator</div>\
+        </div>\
+    </footer>\
+\
+    <script>\
+        lucide.createIcons();\
+        \
+        // Smooth scroll\
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => \{\
+            anchor.addEventListener('click', function (e) \{\
+                e.preventDefault();\
+                const target = document.querySelector(this.getAttribute('href'));\
+                if (target) \{\
+                    target.scrollIntoView(\{ behavior: 'smooth', block: 'start' \});\
+                \}\
+            \});\
+        \});\
+\
+        // Scroll reveal animation\
+        const observerOptions = \{\
+            threshold: 0.1,\
+            rootMargin: '0px 0px -50px 0px'\
+        \};\
+\
+        const observer = new IntersectionObserver((entries) => \{\
+            entries.forEach(entry => \{\
+                if (entry.isIntersecting) \{\
+                    entry.target.style.opacity = '1';\
+                    entry.target.style.transform = 'translateY(0)';\
+                \}\
+            \});\
+        \}, observerOptions);\
+\
+        document.querySelectorAll('.hover-lift, .group').forEach(el => \{\
+            el.style.opacity = '0';\
+            el.style.transform = 'translateY(20px)';\
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';\
+            observer.observe(el);\
+        \});\
+    </script>\
+</body>\
+</html>'''\
+\
+# Save the file\
+with open('/mnt/kimi/output/tian_xuezhuo_portfolio.html', 'w', encoding='utf-8') as f:\
+    f.write(html_content)\
+\
+print("\uc0\u32593 \u39029 \u24050 \u29983 \u25104 \u65281 ")\
+print("\uc0\u25991 \u20214 \u36335 \u24452 : /mnt/kimi/output/tian_xuezhuo_portfolio.html")\
+}
